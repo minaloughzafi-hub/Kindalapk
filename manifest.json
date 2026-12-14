@@ -1,0 +1,11 @@
+{
+  "name": "قارئي",
+  "short_name": "قارئي",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#e7e7e2",
+  "theme_color": "#e7e7e2",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
